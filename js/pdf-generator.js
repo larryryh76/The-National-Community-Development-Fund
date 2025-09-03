@@ -61,7 +61,7 @@ function generateGrantPDF(grantData) {
     doc.setFont('helvetica', 'normal');
     const bodyText = `On behalf of the board of The National Community Development Fund, it is with great pleasure that we award you this grant. Your application for "${grantData.purpose}" stood out due to its clarity and potential for impact.
     
-o claim your funds, please email floraanderson606@gmail.com. Please keep this document for your records.
+To claim your funds, please email floraanderson606@gmail.com and attach this document. Please keep this document for your records.
 
 We wish you the very best in your endeavors.`;
     
