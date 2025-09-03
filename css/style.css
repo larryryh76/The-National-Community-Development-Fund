@@ -1,0 +1,651 @@
+:root {
+    --primary-color: #0A2240; /* Deep Blue */
+    --secondary-color: #F0F4F8; /* Light Gray */
+    --accent-color-gold: #D4AF37; /* Gold */
+    --accent-color-green: #2E8540; /* Green */
+    --text-color: #333333;
+    --header-text-color: #FFFFFF;
+    --font-primary: 'Public Sans', sans-serif;
+    --font-secondary: 'Merriweather', serif;
+}
+
+body {
+    font-family: var(--font-primary);
+    color: var(--text-color);
+    margin: 0;
+    background-color: var(--secondary-color);
+}
+
+header {
+    background-color: var(--primary-color);
+    color: var(--header-text-color);
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--font-secondary);
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 2rem;
+}
+
+nav ul li a {
+    color: var(--header-text-color);
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--accent-color-gold);
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.hero {
+    text-align: center;
+    padding: 4rem 2rem;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+.hero h1 {
+    font-family: var(--font-secondary);
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.subheadline {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 2rem;
+}
+
+.cta-button {
+    background-color: var(--accent-color-green);
+    color: #FFFFFF;
+    padding: 1rem 2rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.2rem;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #256a33; /* Darker green */
+}
+
+.deadline {
+    text-align: center;
+    padding: 2rem;
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+.deadline h2 {
+    font-family: var(--font-secondary);
+    margin-bottom: 1rem;
+}
+
+#countdown-timer {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+#countdown-timer span {
+    color: var(--accent-color-gold);
+    margin: 0 0.5rem;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 2rem;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+.stat-item h3 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin: 0 0 0.5rem 0;
+}
+
+.stat-item p {
+    font-size: 1rem;
+    color: #555;
+    margin: 0;
+}
+
+.trust-seals {
+    text-align: center;
+    padding: 2rem;
+}
+
+.trust-seals img {
+    height: 100px;
+    margin: 0 1.5rem;
+    opacity: 0.7;
+    transition: opacity 0.3s;
+}
+
+.trust-seals img:hover {
+    opacity: 1;
+}
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+/* Styles for Awards Page */
+.page-title {
+    text-align: center;
+    padding: 2rem 0;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 2rem;
+}
+
+.page-title h1 {
+    font-family: var(--font-secondary);
+    font-size: 2.5rem;
+    color: var(--primary-color);
+}
+
+.awards-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 0 2rem 5rem; /* Added bottom padding to avoid overlap with ticker */
+}
+
+.winner-card {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.winner-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.winner-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    background-color: #e0e0e0; /* Placeholder color */
+}
+
+.winner-card-content {
+    padding: 1.5rem;
+}
+
+.winner-card-content h3 {
+    font-family: var(--font-secondary);
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    margin: 0 0 0.5rem 0;
+}
+
+.winner-card-content .amount {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--accent-color-green);
+    margin-bottom: 1rem;
+}
+
+.winner-card-content .purpose {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 0.5rem;
+}
+
+.winner-card-content .location {
+    font-size: 0.9rem;
+    color: #777;
+}
+
+/* Ticker Styles */
+.ticker-wrap {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    background-color: var(--primary-color);
+    padding: 0.75rem 0;
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+.ticker {
+    display: inline-block; /* Changed for animation */
+    white-space: nowrap;
+    color: var(--secondary-color);
+    padding-left: 100%; /* Start off-screen */
+    animation: ticker-scroll 40s linear infinite;
+}
+
+.ticker-item {
+    display: inline-block; /* Changed for animation */
+    padding: 0 2rem;
+    font-size: 1rem;
+}
+
+.ticker-item .amount {
+    color: var(--accent-color-gold);
+    font-weight: 700;
+}
+
+/* Ticker Animation */
+@keyframes ticker-scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+/* Styles for Claim Grant Page */
+#claim-form {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    padding: 2rem 3rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: var(--primary-color);
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: var(--font-primary);
+    font-size: 1rem;
+    box-sizing: border-box; /* Important for width */
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 5px rgba(10, 34, 64, 0.2);
+}
+
+#claim-form .cta-button {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.2rem;
+}
+
+/* Verification, Approval, Rejection Messages */
+#verification-process,
+.result-message {
+    text-align: center;
+    padding: 4rem 2rem;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    margin: 2rem auto;
+    max-width: 800px;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.result-message h2 {
+    font-family: var(--font-secondary);
+    font-size: 2.5rem;
+    color: var(--primary-color);
+}
+
+#approval-message h2 {
+    color: var(--accent-color-green);
+}
+
+.grant-details {
+    background-color: var(--secondary-color);
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin: 2rem auto;
+    max-width: 400px;
+    text-align: left;
+}
+
+.grant-details p {
+    margin: 0.5rem 0;
+    font-size: 1.1rem;
+}
+
+.grant-details strong {
+    color: #333;
+}
+
+.grant-details span {
+    font-weight: 700;
+    color: var(--primary-color);
+    float: right;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Progress Bar */
+.progress-bar {
+    width: 100%;
+    background-color: #e0e0e0;
+    border-radius: 5px;
+    overflow: hidden;
+    margin: 2rem 0;
+}
+
+.progress {
+    width: 0%;
+    height: 30px;
+    background-color: var(--accent-color-green);
+    background-image: linear-gradient(
+        45deg,
+        rgba(255, 255, 255, 0.15) 25%,
+        transparent 25%,
+        transparent 50%,
+        rgba(255, 255, 255, 0.15) 50%,
+        rgba(255, 255, 255, 0.15) 75%,
+        transparent 75%,
+        transparent
+    );
+    background-size: 40px 40px;
+    animation: progress-bar-stripes 2s linear infinite;
+    transition: width 0.4s ease-out;
+}
+
+#verification-step {
+    font-style: italic;
+    color: #555;
+    margin-top: 1rem;
+    font-size: 1.1rem;
+}
+
+/* Confetti Canvas */
+#approval-message {
+    position: relative; /* Needed for confetti canvas positioning */
+}
+
+#confetti-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+    pointer-events: none;
+}
+
+/* Keyframe animation */
+@keyframes progress-bar-stripes {
+    from { background-position: 40px 0; }
+    to { background-position: 0 0; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+/* --- Append to css/style.css --- */
+
+/* Styles for Contact Page Layout */
+.content-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.content-main {
+    flex: 3; /* Takes up the majority of the space */
+    min-width: 300px;
+}
+
+.content-sidebar {
+    flex: 1; /* Takes up the remaining space */
+    min-width: 280px;
+}
+
+.content-section {
+    background-color: #FFFFFF;
+    padding: 2rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.content-section h2 {
+    font-family: var(--font-secondary);
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--accent-color-gold);
+    padding-bottom: 0.5rem;
+    margin-top: 0;
+}
+
+/* Sidebar Styles */
+.sidebar-widget {
+    background-color: #FFFFFF;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.sidebar-widget h3 {
+    font-family: var(--font-secondary);
+    color: var(--primary-color);
+    margin-top: 0;
+}
+
+.sidebar-widget ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-widget ul li {
+    margin-bottom: 0.75rem;
+}
+
+.sidebar-widget ul li a {
+    color: var(--accent-color-green);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.sidebar-widget ul li a:hover {
+    text-decoration: underline;
+}
+
+.partner-logo-text {
+    background-color: var(--secondary-color);
+    padding: 1rem;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+/* Testimonial Styles */
+.testimonial-card {
+    border-left: 5px solid var(--accent-color-gold);
+    padding-left: 1.5rem;
+    margin: 2rem 0;
+}
+
+.testimonial-card blockquote {
+    margin: 0;
+    font-style: italic;
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+.testimonial-card cite {
+    display: block;
+    margin-top: 0.75rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+#contact-form-section .form-group {
+    padding: 0; /* Override default padding for this specific form */
+}
+
+/* =======================
+   Mobile Responsiveness
+   ======================= */
+
+/* General responsiveness */
+img, video, iframe {
+    max-width: 100%;
+    height: auto;
+}
+
+main, .content-wrapper, .hero, .deadline, .stats, .trust-seals, .awards-gallery, #claim-form {
+    padding: 1rem;
+    margin: 0 auto;
+}
+
+/* Navigation - Hamburger */
+.menu-toggle {
+    display: none;
+    font-size: 1.8rem;
+    background: none;
+    border: none;
+    color: var(--header-text-color);
+    cursor: pointer;
+}
+
+@media (max-width: 900px) {
+    nav ul {
+        display: none;
+        flex-direction: column;
+        background-color: var(--primary-color);
+        position: absolute;
+        top: 70px;
+        right: 0;
+        width: 200px;
+        border-radius: 0 0 8px 8px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        padding: 1rem 0;
+        z-index: 1000;
+    }
+
+    nav ul li {
+        margin: 1rem 0;
+        text-align: center;
+    }
+
+    nav ul.show {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+}
+
+/* Hero section */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    .subheadline {
+        font-size: 1rem;
+    }
+    .cta-button {
+        display: inline-block;
+        width: 100%;
+        font-size: 1rem;
+        padding: 0.75rem;
+    }
+}
+
+/* Stats section */
+@media (max-width: 768px) {
+    .stats {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+}
+
+/* Trust seals */
+@media (max-width: 768px) {
+    .trust-seals img {
+        height: 60px;
+        margin: 0.5rem;
+    }
+}
+
+/* Content wrapper (contact page, etc.) */
+@media (max-width: 900px) {
+    .content-wrapper {
+        flex-direction: column;
+    }
+}
+
+/* Form elements */
+@media (max-width: 600px) {
+    #claim-form {
+        padding: 1.5rem;
+    }
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+        font-size: 0.95rem;
+    }
+}

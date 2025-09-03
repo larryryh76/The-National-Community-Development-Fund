@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>National Community Development Fund</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">The National Community Development Fund</div>
+            <button class="menu-toggle">☰</button>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="awards.html">Awards</a></li>
+                <li><a href="claim.html">Claim Grant</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Unlock Funding for Your Vision</h1>
+            <p class="subheadline">Supporting community projects and individual initiatives across the nation. Your opportunity is here.</p>
+            <a href="claim.html" class="cta-button">Claim Your Grant</a>
+        </section>
+
+        <section class="deadline">
+            <h2>Application Deadline</h2>
+            <div id="countdown-timer">
+                <span id="days">00</span> days
+                <span id="hours">00</span> hours
+                <span id="minutes">00</span> minutes
+                <span id="seconds">00</span> seconds
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="stat-item">
+                <h3><span id="applicants-today">1,428</span></h3>
+                <p>Applicants Today</p>
+            </div>
+            <div class="stat-item">
+                <h3>$<span id="grants-awarded-today">2,345,678</span></h3>
+                <p>Awarded Today</p>
+            </div>
+        </section>
+
+        <section class="trust-seals">
+            <img src="assets/seal1.png" alt="Trust Seal 1">
+            <img src="assets/seal2.png" alt="Trust Seal 2">
+            <img src="assets/seal3.png" alt="Trust Seal 3">
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 The National Community Development Fund. All rights reserved.</p>
+        <p></p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/countdown.js"></script>
+    <script>
+document.addEventListener("DOMContentLoaded", function() {
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navMenu = document.querySelector("nav ul");
+
+    menuToggle.addEventListener("click", () => {
+        navMenu.classList.toggle("show");
+    });
+});
+</script>
+
+</body>
+</html>

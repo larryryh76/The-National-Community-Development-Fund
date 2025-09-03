@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recent Awards - National Community Development Fund</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">The National Community Development Fund</div>
+            <button class="menu-toggle">☰</button>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="awards.html">Awards</a></li>
+                <li><a href="claim.html">Claim Grant</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <h1>Our Honorees</h1>
+            <p>Celebrating the individuals and projects making a difference in their communities.</p>
+        </section>
+
+        <section class="awards-gallery">
+            <!-- Winner cards will be dynamically inserted here by JavaScript -->
+        </section>
+    </main>
+
+    <div class="ticker-wrap">
+        <div class="ticker">
+            <!-- Ticker items will be dynamically inserted here -->
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 The National Community Development Fund. All rights reserved.</p>
+        <p></p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/ticker.js"></script>
+    <script>
+document.addEventListener("DOMContentLoaded", function() {
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navMenu = document.querySelector("nav ul");
+
+    menuToggle.addEventListener("click", () => {
+        navMenu.classList.toggle("show");
+    });
+});
+</script>
+
+</body>
+</html>

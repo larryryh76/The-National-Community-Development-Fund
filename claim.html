@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Claim Your Grant - National Community Development Fund</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">The National Community Development Fund</div>
+            <button class="menu-toggle">☰</button>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="awards.html">Awards</a></li>
+                <li><a href="claim.html">Claim Grant</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+        <div id="form-container">
+            <section class="page-title">
+                <h1>Grant Application</h1>
+                <p>Complete the form below to apply for your grant. All fields are required.</p>
+            </section>
+
+            <form id="claim-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="country">Country of Residence</label>
+                    <input type="text" id="country" name="country" required>
+                </div>
+                <div class="form-group">
+                    <label for="purpose-quiz">Primary Purpose of Grant (Eligibility Quiz)</label>
+                    <select id="purpose-quiz" name="purpose-quiz" required>
+                        <option value="">-- Please choose an option --</option>
+                        <option value="community">Community Development / Non-Profit</option>
+                        <option value="education">Educational Endeavors</option>
+                        <option value="business">Small Business Startup</option>
+                        <option value="personal">Personal Expenses</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="purpose-details">Provide a brief description of your project (2-3 sentences)</label>
+                    <textarea id="purpose-details" name="purpose-details" rows="4" required></textarea>
+                </div>
+
+                <button type="submit" class="cta-button">Submit Application</button>
+            </form>
+        </div>
+
+        <!-- Verification / Scanning Animation (Initially Hidden) -->
+        <div id="verification-process" class="hidden">
+            <h2>Verifying Your Application...</h2>
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+            <p id="verification-step">Cross-referencing applicant data...</p>
+        </div>
+
+        <!-- Approval Message (Initially Hidden) -->
+        <div id="approval-message" class="hidden result-message">
+            <canvas id="confetti-canvas"></canvas>
+            <h2>Congratulations!</h2>
+            <p>Your grant application has been approved!</p>
+            <div class="grant-details">
+                <p><strong>Grant ID:</strong> <span id="grant-id"></span></p>
+                <p><strong>Award Amount:</strong> <span id="grant-amount"></span></p>
+            </div>
+            <p>To finalize your claim, please download the official award document and follow the instructions within.</p>
+            <button id="download-pdf" class="cta-button">Download Award PDF</button>
+            <a href="mailto:floraanderson606@gmail.com?subject=Claiming My Grant" class="cta-button" style="margin-top: 1rem; display: inline-block;">Claim via Email</a>
+        </div>
+
+        <!-- Rejection Message (Initially Hidden) -->
+        <div id="rejection-message" class="hidden result-message">
+            <h2>Regarding Your Application</h2>
+            <p>Thank you for your interest. After careful review, we regret to inform you that we cannot approve your application at this time.</p>
+            <p>Our funding is limited and highly competitive. We encourage you to explore other resources and wish you the best in your endeavors.</p>
+            <a href="index.html" class="cta-button">Return to Homepage</a>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 The National Community Development Fund. All rights reserved.</p>
+        <p></p>
+    </footer>
+
+    <!-- JS Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <!-- Our Custom Scripts -->
+    <script src="js/pdf-generator.js"></script>
+    <script src="js/form.js"></script>
+    <script>
+document.addEventListener("DOMContentLoaded", function() {
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navMenu = document.querySelector("nav ul");
+
+    menuToggle.addEventListener("click", () => {
+        navMenu.classList.toggle("show");
+    });
+});
+</script>
+
+</body>
+</html>

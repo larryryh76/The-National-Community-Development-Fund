@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - National Community Development Fund</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">The National Community Development Fund</div>
+            <button class="menu-toggle">☰</button>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="awards.html">Awards</a></li>
+                <li><a href="claim.html">Claim Grant</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+           
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <h1>About & Contact</h1>
+            <p>Learn more about our mission and how to get in touch.</p>
+        </section>
+
+        <div class="content-wrapper">
+            <div class="content-main">
+                <section id="about" class="content-section">
+                    <h2>Our Mission</h2>
+                    <p>The National Community Development Fund (NCDF) is a fictional organization dedicated to fostering growth, innovation, and stability in communities nationwide. We believe in empowering individuals and groups to turn their visionary ideas into reality. Our funding priorities include non-profit initiatives, educational programs, small business startups, and projects that promote cultural heritage and environmental sustainability.</p>
+                </section>
+
+                <section id="contact-form-section" class="content-section">
+                    <h2>Contact Us</h2>
+                    <p>For inquiries, please use the form below. </p>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="contact-name">Your Name</label>
+                            <input type="text" id="contact-name" name="contact-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Your Email</label>
+                            <input type="email" id="contact-email" name="contact-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-subject">Subject</label>
+                            <input type="text" id="contact-subject" name="contact-subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" name="contact-message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="cta-button">Send Message</button>
+                    </form>
+                    <p id="contact-success-message" class="hidden" style="margin-top: 1rem; color: var(--accent-color-green); font-weight: bold;">Thank you for your message! (This is a simulation).</p>
+                </section>
+
+                <section id="testimonials" class="content-section">
+                    <h2>Success Stories</h2>
+                    <div class="testimonial-card">
+                        <blockquote>"The NCDF grant was a game-changer for our after-school coding club. We were able to purchase new equipment and reach twice as many students. We are incredibly grateful!"</blockquote>
+                        <cite>– Aisha K., Chicago, Illinois</cite>
+                    </div>
+                    <div class="testimonial-card">
+                        <blockquote>"Starting my own bakery felt like an impossible dream until I received funding from the NCDF. Their support went beyond the financial; it was a vote of confidence that I desperately needed."</blockquote>
+                        <cite>– Samuel B., Atlanta, Georgia</cite>
+                    </div>
+                </section>
+            </div>
+
+            <aside class="content-sidebar">
+                <div class="sidebar-widget">
+                    <h3>Educational Resources</h3>
+                    <p>To learn more about real grant opportunities and how to protect yourself from scams, please visit these official resources:</p>
+                    <ul>
+                        <li><a href="https://www.grants.gov" target="_blank" rel="noopener noreferrer">Grants.gov</a></li>
+                        <li><a href="https://www.consumer.ftc.gov/articles/grant-scams" target="_blank" rel="noopener noreferrer">FTC: Grant Scams</a></li>
+                        <li><a href="https://candid.org/" target="_blank" rel="noopener noreferrer">Candid Learning</a></li>
+                    </ul>
+                </div>
+                 <div class="sidebar-widget">
+                    <h3>Partners</h3>
+                    <div class="partner-logos">
+                        <p class="partner-logo-text">Global Philanthropy Forum</p>
+                        <p class="partner-logo-text">Community First Initiative</p>
+                        <p class="partner-logo-text">Innovate & Educate Foundation</p>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 The National Community Development Fund. All rights reserved.</p>
+       
+    </footer>
+
+    <script>
+        // Simple script to show a success message for the fake contact form
+        const contactForm = document.getElementById('contact-form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const successMsg = document.getElementById('contact-success-message');
+                if(successMsg) successMsg.classList.remove('hidden');
+                this.reset();
+            });
+        }
+    </script>
+    <script>
+document.addEventListener("DOMContentLoaded", function() {
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navMenu = document.querySelector("nav ul");
+
+    menuToggle.addEventListener("click", () => {
+        navMenu.classList.toggle("show");
+    });
+});
+</script>
+
+
+</body>
+</html>
